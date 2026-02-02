@@ -1,0 +1,5 @@
+{
+  "name": "Feedback Dashboard",
+  "description": "A dashboard to display user feedback from a Google Sheet and provide a quick way to send draft emails to respondents.",
+  "requestFramePermissions": []
+}
